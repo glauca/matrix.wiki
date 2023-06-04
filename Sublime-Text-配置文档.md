@@ -104,7 +104,7 @@ phpfmt Settings - User
 		"AlignPHPCode",
 		"ReindentSwitchBlocks"
 	],
-	"php_bin": "E:\\software\\php-5.6.19-Win32-VC11-x64\\php.exe",
+	"php_bin": "/usr/bin/php",
 	"psr1": true,
 	"psr2": true,
 	"version": 4
